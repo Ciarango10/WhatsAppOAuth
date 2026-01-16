@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\WhatsappOauth2.0.props" />
+</Project>

@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviar Mensaje WhatsApp</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2>Enviar Mensaje de WhatsApp</h2>
+
+        <form id="whatsappForm">
+            <div class="form-group">
+                <label for="PhoneNumber">Número de Teléfono:</label>
+                <input type="text" name="PhoneNumber" id="PhoneNumber" class="form-control" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+
+        <!-- Mostrar el estado -->
+        <div id="status-message">
+            <p id="statusText"></p>
+        </div>
+    </div>
+
+    @section scripts {
+        <script src="~/js/SendMessage.js"></script>
+    }
+</body>
+</html>
